@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "mongodb": "^7.9.1",
+    "resend": "^6.41.0"
+  }
+}
